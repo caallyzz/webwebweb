@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Todo List — Drag & Drop</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Todo List</h1>
+
+    <form id="task-form" class="task-form" action="#">
+      <input id="task-input" placeholder="Tambahkan tugas baru..." aria-label="Tambah tugas" />
+      <button id="add-btn" type="submit">Tambah</button>
+    </form>
+
+    <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+    <div class="toolbar">
+      <div id="count" class="count">0 tugas</div>
+      <div class="buttons">
+        <button id="clear-completed">Hapus selesai</button>
+        <button id="clear-all" class="danger">Kosongkan</button>
+      </div>
+    </div>
+
+    <footer class="credits">Disimpan di localStorage · Seret untuk mengatur ulang</footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
